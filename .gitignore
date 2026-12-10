@@ -1,0 +1,8 @@
+state.json
+ledger.jsonl
+early_state.json
+early_log.jsonl
+suspicious_wallets.json
+__pycache__/
+*.pyc
+.env
